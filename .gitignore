@@ -1,0 +1,10 @@
+# never commit secrets, tokens or local environments
+.venv/
+__pycache__/
+*.pyc
+.env
+.dev.vars
+tokens.json
+config.json
+.DS_Store
+.wrangler/
