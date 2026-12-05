@@ -2,8 +2,6 @@
 
 Connects my WHOOP data to Claude through the [Model Context Protocol](https://modelcontextprotocol.io), so I can ask things like *"how did my HRV trend this month?"* and get answers from my real numbers. It also powers a daily morning health brief from Claude Duet, which acts as my recovery and training coach.
 
-Built with Claude in one afternoon (December 2026).
-
 ## Why
 
 WHOOP's in-app coach only knows WHOOP. Once the data is in Claude, it can sit next to everything else: my calendar, my training plan, my goals. And a proactive agent can message me first, so I don't have to open another app.
